@@ -2,6 +2,13 @@
 
 A record of the work done on my two projects: this website and the music player. Newest first. Dates come from Git history where there is one; entries marked *(guess)* are my best reconstruction.
 
+## Nov 28, 2026
+
+**Music player**
+- Fixed the animated background: `index.html` now puts the `bg-mesh` class on `<body>`, so the drifting glows actually show. Moved the animation onto `.bg-mesh`, fixed the `-webkit-animation` line, added `@-webkit-keyframes`, and turned the animation off when "Reduce motion" is on.
+- Merged the two copies of the project (the Mac folder and the project files). They were already identical apart from the new README and `CHANGES.md`, so both now match.
+- Updated the README's features and known issues after the playlist and server fixes.
+
 ## Nov 26, 2026
 
 **Both projects**
