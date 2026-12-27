@@ -67,15 +67,40 @@ button:hover {
   background-color: #86003c9b;
 }
 
-a {
-  margin-top: 30px;
-  margin-bottom: 30px;
-  padding-top: 30px;
-  padding-bottom: 30px;
-  position: relative;
+/* ---------- Links ---------- */
+
+/* A box around both links, with space above and below it so it doesn't
+   touch the picture or the comment form */
+.link-container {
+  margin: 50px 30px;
+  padding: 25px 20px;
+  border: 4px dashed greenyellow;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 10px 10px 20px rgba(48, 0, 120, 0.5);
 }
+
+/* Links are "inline" by default, which ignores top/bottom margins.
+   inline-block makes the margins and padding actually work. */
+a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 10px 25px;
+  border: 3px solid aquamarine;
+  border-radius: 50px;
+  background-color: rgba(0, 0, 0, 0.25);
+  color: greenyellow;
+  font-family: "Courier New", Courier, monospace;
+  font-style: oblique;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
 a:hover {
   cursor: pointer;
+  background-color: #86003c9b;
+  transform: scale(1.08);
 }
 
 /* 2. Style the Textarea to match the clean vibe */
@@ -93,7 +118,55 @@ a:hover {
   border-color: #23a6d5;      /* Matches the border to your button color when active */
 }
 
+/* ---------- Picture frame ---------- */
+
+/* A double border whose color slowly changes, like the background */
+.photo-frame {
+  max-width: 320px;
+  min-height: 200px;
+  margin: 50px 30px;
+  padding: 20px;
+  border: 8px double aquamarine;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: frameColor 6s linear infinite;
+}
+
+@keyframes frameColor {
+  0%   { border-color: aquamarine; }
+  33%  { border-color: greenyellow; }
+  66%  { border-color: rgb(255, 0, 170); }
+  100% { border-color: aquamarine; }
+}
+
 img {
-margin-top: 30px;
-padding-top: 30px;
+  max-width: 100%;
+  border-radius: 20px;
+  color: greenyellow;
+  font-family: "Courier New", Courier, monospace;
+  font-style: oblique;
+}
+
+/* ---------- Comment form ---------- */
+
+.input-wrapper {
+  margin: 50px 30px;
+  padding: 25px;
+  max-width: 420px;
+  border: 4px dotted rgb(255, 0, 170);
+  border-radius: 30px;
+  background-color: rgba(0, 0, 0, 0.15);
+  box-shadow: 10px 10px 20px rgba(48, 0, 120, 0.5);
+}
+
+#message {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.char-count {
+  color: greenyellow;
+  font-family: "Courier New", Courier, monospace;
 }
