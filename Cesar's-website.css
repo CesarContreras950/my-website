@@ -103,6 +103,19 @@ a:hover {
   transform: scale(1.08);
 }
 
+/* On phone-sized screens, slim the links down so they still fit side by side */
+@media (max-width: 500px) {
+  .link-container {
+    padding: 20px 10px;
+  }
+
+  a {
+    margin: 5px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
 /* 2. Style the Textarea to match the clean vibe */
 #message {
   padding: 15px;              /* Gives your text some breathing room inside the box */
